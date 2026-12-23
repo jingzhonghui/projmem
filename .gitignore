@@ -1,0 +1,5 @@
+dist/
+.tmp_workspace/
+*.test
+*.out
+.DS_Store
